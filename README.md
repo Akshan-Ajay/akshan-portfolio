@@ -1,36 +1,133 @@
-# Akshan Suthakaran — Portfolio
+# Akshan Suthakaran — Data Science Portfolio
 
-A React + Vite + Tailwind CSS + Framer Motion portfolio site.
+> **Reading the signal before the surge arrives.**
 
-## Run locally
+A modern, animated personal portfolio built to showcase my work across **Data Science, Machine Learning, Statistics, Time Series Forecasting, and Full-Stack Development**.
 
-```bash
-npm install
-npm run dev
-```
+🌐 **Live Portfolio:** [https://dazzling-jalebi-e316d6.netlify.app/](https://dazzling-jalebi-e316d6.netlify.app/)
 
-Then open the printed local URL (usually http://localhost:5173).
+---
 
-## Build for production
+## 👨‍💻 About Me
 
-```bash
-npm run build
-```
+I'm **Akshan Suthakaran**, a BSc (Hons) Data Science undergraduate at **NSBM Green University**, affiliated with **Plymouth University, UK**.
 
-Output goes to `dist/`. Deploy that folder to any static host (Vercel, Netlify, GitHub Pages, etc).
+I'm particularly interested in using data to understand patterns, forecast what may happen next, and build systems that can turn analysis into practical decisions.
 
-## Editing content
+My current interests include:
 
-All text content (projects, skills, timeline, contact info) lives in one place:
-`src/data/content.js` — edit that file to update the site without touching components.
+- 📊 Data Science & Analytics
+- 🤖 Machine Learning
+- 🔮 Time Series Forecasting
+- 🌧️ Flood Risk Prediction
+- 🧠 Explainable Machine Learning
+- 💻 Full-Stack Development
+- 📈 Data Visualization
 
-## Structure
+---
 
-```
-src/
-  components/   UI sections (Hero, Projects, Research, Skills, etc.)
-  data/         content.js — all editable copy and data
-  index.css     Tailwind directives + shared utility classes
-  App.jsx       page composition
-  main.jsx      React entry point
-```
+## 🚀 Featured Projects
+
+### 🍔 Food Delivery Time Prediction
+
+**Python · Pandas · NumPy · Matplotlib · Seaborn · Scikit-learn**
+
+Data analysis project investigating the factors that influence food delivery time.
+
+**Highlights:**
+
+- Analysed and cleaned **43,607 delivery records**
+- Performed missing-value handling and feature engineering
+- Applied IQR-based outlier detection
+- Used ANOVA, t-tests, and correlation analysis
+- Investigated traffic, weather, festival conditions, and peak hours
+- Identified important factors associated with delivery time
+
+**Next step:** Random Forest / XGBoost prediction model and a Streamlit application.
+
+---
+
+### ✈️ SF Air Traffic Landings Forecast
+
+**Python · Pandas · Statsmodels · Matplotlib · SARIMA**
+
+A time-series forecasting project using monthly San Francisco airport landing data.
+
+**Highlights:**
+
+- Processed **195 monthly observations**
+- Performed ADF stationarity testing
+- Applied regular and seasonal differencing
+- Analysed ACF/PACF plots
+- Compared SARIMA candidates using AIC/BIC
+- Selected `SARIMA(2,1,1)(1,1,1,12)`
+- Performed residual diagnostics
+- Validated the model against a held-out test period
+
+**Results:**
+
+| Metric | Result |
+|---|---:|
+| RMSE | 945.53 |
+| MAE | 755.35 |
+| Approx. forecast error | ~5% |
+
+---
+
+### 🍽️ AR Café Management System
+
+**PHP · Microsoft SQL Server · JavaScript · Model Viewer · GLB / USDZ**
+
+A team-built web application combining café management with interactive augmented-reality food visualisation.
+
+**My contribution:**
+
+- Developed the AR module
+- Integrated 3D food models
+- Implemented food customisation
+- Integrated GLB and USDZ assets
+- Worked on mobile AR support
+- Contributed to menu and AR model management
+
+**Team:** 5 members
+
+---
+
+### 📋 TaskPulse
+
+**React · Node.js · Express · MongoDB · Mongoose · JWT · Socket.io · Docker**
+
+A full-stack collaborative Kanban board developed as a team project.
+
+**My scope:**
+
+- Create Task page
+- Task Detail page
+- Task cards
+- Modal interfaces
+- Task-related state management
+
+**Status:** In progress
+
+---
+
+## 🔬 Research Interest
+
+### 🌧️ Flood-Risk Early Warning for Sri Lankan River Basins
+
+I'm currently exploring a final-year project concept focused on **short-term flood-risk prediction for Sri Lankan river basins**.
+
+The proposed system would combine rainfall, river-gauge, and terrain information with machine learning to provide an interpretable risk assessment.
+
+```text
+Rainfall + River Data
+        ↓
+     Cleaning
+        ↓
+Feature Engineering
+        ↓
+   ML Model
+        ↓
+   Risk Score
+        ↓
+    Dashboard
