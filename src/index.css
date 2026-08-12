@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: #4fd1c1;
+  color: #0a1a1e;
+}
+
+@layer components {
+  .eyebrow {
+    @apply font-mono text-xs tracking-[.18em] uppercase text-river flex items-center gap-2.5 mb-4;
+  }
+  .eyebrow::before {
+    content: '';
+    @apply w-5 h-px bg-river inline-block;
+  }
+  .lede {
+    @apply text-[17px] md:text-[19px] leading-relaxed text-paperDim max-w-[60ch];
+  }
+  .tag {
+    @apply font-mono text-[11.5px] text-paperDim border border-lineStrong px-2.5 py-1.5 rounded-sm whitespace-nowrap;
+  }
+  .btn {
+    @apply font-mono text-[12.5px] tracking-wider uppercase px-6 py-3.5 rounded-sm inline-flex items-center gap-2 transition-all duration-300;
+  }
+  .btn-primary {
+    @apply bg-river text-ink border border-river hover:-translate-y-0.5 hover:bg-[#63ded0];
+  }
+  .btn-ghost {
+    @apply bg-transparent text-paper border border-lineStrong hover:-translate-y-0.5 hover:border-river hover:text-river;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
