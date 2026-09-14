@@ -5,7 +5,7 @@ export const profile = {
   tagline: 'Reading the signal before the surge arrives.',
   summary:
     "I build models that forecast what's coming — flight traffic, delivery delays, river levels — so the people relying on that data have time to act. Currently a Data Science undergraduate at NSBM Green University, affiliated with Plymouth University, UK.",
-  email: 'ajay20020512akshan@gmail.com',
+  email: 'akshan.suthakaran.ds@gmail.com',
   phone: '+94 76 966 4541',
   linkedin: 'https://www.linkedin.com/in/akshan-suthakaran-34311b355/',
   github: 'https://github.com/Akshan-Ajay',
